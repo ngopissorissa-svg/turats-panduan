@@ -1,0 +1,228 @@
+{
+  "versi": 1,
+  "diperbarui": "2026-12-10",
+  "kategori": [
+    {
+      "id": "mulai",
+      "ikon": "download",
+      "urutan": 1,
+      "judul": {
+        "id": "Mulai",
+        "en": "Getting started",
+        "ar": "البداية"
+      }
+    },
+    {
+      "id": "baca",
+      "ikon": "read",
+      "urutan": 2,
+      "judul": {
+        "id": "Membaca & mencari",
+        "en": "Reading & searching",
+        "ar": "القراءة والبحث"
+      }
+    },
+    {
+      "id": "catat",
+      "ikon": "highlight",
+      "urutan": 3,
+      "judul": {
+        "id": "Sorotan & catatan",
+        "en": "Highlights & notes",
+        "ar": "التظليل والملاحظات"
+      }
+    },
+    {
+      "id": "data",
+      "ikon": "sync",
+      "urutan": 4,
+      "judul": {
+        "id": "Data & cadangan",
+        "en": "Data & backup",
+        "ar": "البيانات والنسخ الاحتياطي"
+      }
+    }
+  ],
+  "artikel": [
+    {
+      "id": "unduh-kitab",
+      "kategori": "mulai",
+      "urutan": 1,
+      "judul": {
+        "id": "Mengunduh kitab",
+        "en": "Downloading books",
+        "ar": "تنزيل الكتب"
+      },
+      "ringkas": {
+        "id": "Ambil kitab dari katalog ke perpustakaan Anda.",
+        "en": "Get books from the catalog into your library.",
+        "ar": "نزّل الكتب من الفهرس إلى مكتبتك."
+      },
+      "isi": {
+        "id": "Kitab tidak langsung ada di aplikasi. Anda mengunduhnya dari katalog, lalu kitab tersimpan di perangkat dan bisa dibaca tanpa internet.\n\n## Langkah\n\n1. Di layar utama, ketuk **Unduh kitab**.\n2. Pilih kategori atau ketik judul/penulis di kotak pencarian.\n3. Ketuk tombol **Unduh** di samping kitab. Tunggu sampai selesai.\n4. Kembali ke **Maktabah**. Kitab yang baru diunduh sudah muncul di daftar.\n\n> Unduhan butuh internet. Setelah selesai, kitab bisa dibaca kapan saja tanpa internet.\n\n## Mengunduh banyak kitab\n\nDi layar Unduh, Anda bisa mengunduh satu kategori sekaligus. Pastikan ruang penyimpanan cukup dan sebaiknya memakai Wi-Fi.",
+        "en": "A book is not in the app by default. You download it from the catalog; it is then stored on your device and can be read offline.\n\n## Steps\n\n1. On the main screen, tap **Download books**.\n2. Pick a category, or type a title or author in the search box.\n3. Tap **Download** next to the book and wait until it finishes.\n4. Go back to **Maktabah**. The new book is in your list.\n\n> Downloading needs internet. Once finished, the book can be read anytime offline.\n\n## Downloading many books\n\nOn the Download screen you can download a whole category at once. Make sure you have enough storage, and preferably use Wi-Fi.",
+        "ar": "لا يكون الكتاب في التطبيق تلقائيًا. تنزّله من الفهرس ثم يُحفظ على جهازك ويمكن قراءته دون إنترنت.\n\n## الخطوات\n\n1. في الشاشة الرئيسية اضغط **تنزيل الكتب**.\n2. اختر تصنيفًا أو اكتب العنوان أو المؤلف في خانة البحث.\n3. اضغط **تنزيل** بجانب الكتاب وانتظر حتى ينتهي.\n4. ارجع إلى **المكتبة**، ستجد الكتاب في القائمة.\n\n> التنزيل يحتاج إلى إنترنت. بعد انتهائه يمكن قراءة الكتاب في أي وقت دون إنترنت.\n\n## تنزيل كتب كثيرة\n\nفي شاشة التنزيل يمكنك تنزيل تصنيف كامل دفعة واحدة. تأكد من وجود مساحة كافية، ويفضّل استخدام Wi-Fi."
+      }
+    },
+    {
+      "id": "impor-kitab",
+      "kategori": "mulai",
+      "urutan": 2,
+      "judul": {
+        "id": "Mengimpor kitab dari file",
+        "en": "Importing a book from a file",
+        "ar": "استيراد كتاب من ملف"
+      },
+      "ringkas": {
+        "id": "Masukkan file .sqlite, .bok, .db, atau .epub milik Anda.",
+        "en": "Add your own .sqlite, .bok, .db or .epub files.",
+        "ar": "أضف ملفاتك بصيغة sqlite أو bok أو db أو epub."
+      },
+      "isi": {
+        "id": "Anda bisa memasukkan file kitab sendiri dari penyimpanan perangkat, tanpa internet. Aplikasi mengenali formatnya otomatis:\n\n- **.sqlite** (format Maktabah, tabel `b00000` dan `t00000`): langsung terbaca tanpa konversi.\n- **.bok** (Shamela versi 2 dan 3): dikonversi di perangkat, lengkap dengan fihris dan bithoqoh.\n- **.db** (Shamela versi 4 dan Shamela Android): dikonversi dalam hitungan detik.\n- **.epub** (buku elektronik, termasuk ekspor Shamela): setiap bab menjadi satu halaman, fihris diambil dari daftar isi EPUB.\n\n## Langkah\n\n1. Di halaman **Maktabah**, ketuk ikon **Impor kitab** di bilah atas.\n2. Pilih file .sqlite, .bok, .db, atau .epub.\n3. Periksa judul, nama muallif, dan kategori, lalu simpan.\n4. Kitab muncul di **Maktabah**.\n\n> Impor hanya kitab yang Anda berhak memakainya. Jangan membagikan kitab berhak cipta kepada orang lain.\n\nImpor adalah fitur **Premium**. Pengguna gratis dibatasi jumlah kitab.",
+        "en": "You can add your own book files from device storage, offline. The app detects the format automatically:\n\n- **.sqlite** (Maktabah format, tables `b00000` and `t00000`): opens directly without conversion.\n- **.bok** (Shamela v2 and v3): converted on the device, with table of contents and book card.\n- **.db** (Shamela v4 and Shamela Android): converted in seconds.\n- **.epub** (e-books, including Shamela exports): each chapter becomes a page, and the table of contents comes from the EPUB contents list.\n\n## Steps\n\n1. On the **Maktabah** screen, tap the **Import book** icon in the top bar.\n2. Choose a .sqlite, .bok, .db or .epub file.\n3. Check the title, author and category, then save.\n4. The book appears in **Maktabah**.\n\n> Only import books you have the right to use. Do not share copyrighted books with others.\n\nImporting is a **Premium** feature. Free users have a limit on the number of books.",
+        "ar": "يمكنك إضافة ملفات كتبك من ذاكرة الجهاز دون إنترنت، ويتعرّف التطبيق على الصيغة تلقائيًا:\n\n- **sqlite** (صيغة المكتبة، جدولا `b00000` و `t00000`): تُفتح مباشرة دون تحويل.\n- **bok** (الشاملة الإصدار ٢ و ٣): تُحوَّل داخل الجهاز مع الفهرس والبطاقة.\n- **db** (الشاملة الإصدار ٤ والشاملة أندرويد): تُحوَّل في ثوانٍ.\n- **epub** (الكتب الإلكترونية، ومنها المصدّرة من الشاملة): كل فصل يصبح صفحة، ويؤخذ الفهرس من جدول المحتويات.\n\n## الخطوات\n\n1. في شاشة **المكتبة** اضغط أيقونة **استيراد كتاب** في الشريط العلوي.\n2. اختر ملف sqlite أو bok أو db أو epub.\n3. راجع العنوان والمؤلف والقسم ثم احفظ.\n4. يظهر الكتاب في **المكتبة**.\n\n> استورد فقط الكتب التي يحق لك استخدامها، ولا تشارك الكتب المحمية بحقوق النشر.\n\nالاستيراد ميزة **Premium**، وللمستخدم المجاني حدّ لعدد الكتب."
+      }
+    },
+    {
+      "id": "membaca",
+      "kategori": "baca",
+      "urutan": 1,
+      "judul": {
+        "id": "Membaca kitab",
+        "en": "Reading a book",
+        "ar": "قراءة الكتاب"
+      },
+      "ringkas": {
+        "id": "Navigasi halaman, fihris, dan tampilan.",
+        "en": "Pages, table of contents and display.",
+        "ar": "التنقل بين الصفحات والفهرس والعرض."
+      },
+      "isi": {
+        "id": "Ketuk kitab di **Maktabah** untuk membukanya. Teks Arab dibaca dari kanan ke kiri.\n\n- Geser atau ketuk panah untuk pindah halaman.\n- Buka **Fihris** (daftar isi) untuk melompat ke bab tertentu.\n- Aplikasi mengingat halaman terakhir yang Anda baca; buka lagi kitabnya dan Anda lanjut dari sana.\n- Kitab yang sering dibuka ada di **Riwayat**. Tandai **Favorit** agar mudah ditemukan.\n\n## Tampilan\n\nDi **Pengaturan** Anda bisa mengganti tema warna (Kertas, Pasir, Malam, Zaitun) dan bahasa antarmuka (Indonesia, Inggris, Arab).",
+        "en": "Tap a book in **Maktabah** to open it. Arabic text reads right to left.\n\n- Swipe or tap the arrows to change page.\n- Open the **Table of contents** to jump to a chapter.\n- The app remembers your last page; reopen the book and continue from there.\n- Recently opened books are in **History**. Mark **Favorites** to find books easily.\n\n## Display\n\nIn **Settings** you can change the colour theme (Paper, Sand, Night, Olive) and the interface language (Indonesian, English, Arabic).",
+        "ar": "اضغط على الكتاب في **المكتبة** لفتحه. يُقرأ النص العربي من اليمين إلى اليسار.\n\n- اسحب أو اضغط الأسهم للانتقال بين الصفحات.\n- افتح **الفهرس** للقفز إلى باب معيّن.\n- يتذكّر التطبيق آخر صفحة قرأتها، فتكمل منها عند فتح الكتاب.\n- الكتب المفتوحة حديثًا في **السجل**. أضف إلى **المفضلة** لتجدها بسهولة.\n\n## العرض\n\nمن **الإعدادات** يمكنك تغيير لون السمة وكذلك لغة الواجهة (الإندونيسية والإنجليزية والعربية)."
+      }
+    },
+    {
+      "id": "pencarian",
+      "kategori": "baca",
+      "urutan": 2,
+      "judul": {
+        "id": "Mencari di dalam kitab",
+        "en": "Searching the books",
+        "ar": "البحث في الكتب"
+      },
+      "ringkas": {
+        "id": "Cari kata atau frasa di semua kitab yang diunduh.",
+        "en": "Find words or phrases across all downloaded books.",
+        "ar": "ابحث عن كلمة أو عبارة في كل الكتب."
+      },
+      "isi": {
+        "id": "Buka tab **Cari** lalu ketik kata atau frasa dalam bahasa Arab. Hasil menampilkan kitab, halaman, dan cuplikan teks.\n\n## Tips\n\n- Pencarian tidak peduli harakat: *الصلاة* dan *الصَّلاة* sama-sama ketemu.\n- Ketik beberapa kata untuk mempersempit hasil.\n- Pakai tanda kutip `\"seperti ini\"` untuk mencari frasa persis.\n- Ketuk hasil untuk membuka kitab tepat di halamannya.\n\n> Pencarian pertama kali butuh waktu menyusun indeks. Setelah itu cepat dan tidak memakai internet.",
+        "en": "Open the **Search** tab and type a word or phrase in Arabic. Results show the book, page and a text snippet.\n\n## Tips\n\n- Search ignores diacritics: *الصلاة* and *الصَّلاة* both match.\n- Type several words to narrow the results.\n- Use quotes `\"like this\"` to find an exact phrase.\n- Tap a result to open the book at that page.\n\n> The first search needs time to build the index. After that it is fast and does not use the internet.",
+        "ar": "افتح تبويب **بحث** واكتب كلمة أو عبارة بالعربية. تعرض النتائج الكتاب والصفحة ومقتطفًا من النص.\n\n## نصائح\n\n- البحث لا يهتم بالتشكيل: *الصلاة* و *الصَّلاة* تعطيان النتيجة نفسها.\n- اكتب عدة كلمات لتضييق النتائج.\n- استخدم علامتي التنصيص `\"هكذا\"` للبحث عن عبارة بعينها.\n- اضغط على النتيجة لفتح الكتاب عند صفحتها.\n\n> أول بحث يحتاج وقتًا لبناء الفهرس، وبعده يكون سريعًا ولا يستخدم الإنترنت."
+      }
+    },
+    {
+      "id": "sorotan",
+      "kategori": "catat",
+      "urutan": 1,
+      "judul": {
+        "id": "Menyorot teks dan memberi catatan",
+        "en": "Highlighting text and adding notes",
+        "ar": "تظليل النص وكتابة الملاحظات"
+      },
+      "ringkas": {
+        "id": "Tandai bagian penting dengan 5 warna, tambahkan catatan dan tag.",
+        "en": "Mark key passages in 5 colours, add notes and tags.",
+        "ar": "علّم المقاطع المهمة بخمسة ألوان وأضف ملاحظات ووسومًا."
+      },
+      "isi": {
+        "id": "1. Di halaman kitab, tekan lama dan geser pada teks untuk memilihnya.\n2. Pilih warna stabilo (ada 5 warna).\n3. Untuk menambah catatan atau **tag**, ketuk sorotan tadi lalu isi kolomnya.\n\nSemua sorotan dan catatan terkumpul di halaman **Anotasi**. Di sana Anda bisa mencari berdasarkan kata, tag, atau judul kitab, lalu mengetuk hasilnya untuk kembali ke halaman asalnya.\n\n> Sorotan tersimpan di perangkat Anda. Aktifkan **Sinkronisasi** agar ikut tercadangkan ke Google Drive.",
+        "en": "1. On a book page, long-press and drag over the text to select it.\n2. Choose a highlighter colour (5 colours).\n3. To add a note or **tag**, tap the highlight and fill in the fields.\n\nAll highlights and notes are collected on the **Annotations** page. There you can search by word, tag or book title, and tap a result to return to its page.\n\n> Highlights are stored on your device. Turn on **Sync** to back them up to Google Drive too.",
+        "ar": "1. في صفحة الكتاب اضغط مطولًا واسحب على النص لتحديده.\n2. اختر لون القلم (5 ألوان).\n3. لإضافة ملاحظة أو **وسم** اضغط على التظليل واملأ الحقول.\n\nتجتمع كل التظليلات والملاحظات في صفحة **الملاحظات**. يمكنك هناك البحث بالكلمة أو الوسم أو عنوان الكتاب، ثم الضغط على النتيجة للعودة إلى صفحتها.\n\n> تُحفظ التظليلات على جهازك. فعّل **المزامنة** لتُنسخ احتياطيًا إلى Google Drive أيضًا."
+      }
+    },
+    {
+      "id": "rak",
+      "kategori": "catat",
+      "urutan": 2,
+      "judul": {
+        "id": "Mengatur kitab dengan rak",
+        "en": "Organising books with shelves",
+        "ar": "تنظيم الكتب بالرفوف"
+      },
+      "ringkas": {
+        "id": "Kelompokkan kitab seperti di rak buku.",
+        "en": "Group books like on a bookshelf.",
+        "ar": "اجمع الكتب كما في رف المكتبة."
+      },
+      "isi": {
+        "id": "Rak membantu mengelompokkan kitab, misalnya per mata pelajaran.\n\n1. Di daftar kitab, ketuk ikon rak di samping kitab.\n2. Pilih rak yang ada atau buat rak baru dengan memberi nama.\n3. Buka rak dari menu untuk melihat isinya.\n\nSatu kitab bisa berada di beberapa rak sekaligus.",
+        "en": "Shelves help group your books, for example by subject.\n\n1. In the book list, tap the shelf icon next to a book.\n2. Pick an existing shelf or create a new one by giving it a name.\n3. Open a shelf from the menu to see what is inside.\n\nOne book can be on several shelves at once.",
+        "ar": "تساعد الرفوف على تجميع الكتب، مثلًا حسب المادة.\n\n1. في قائمة الكتب اضغط أيقونة الرف بجانب الكتاب.\n2. اختر رفًّا موجودًا أو أنشئ رفًّا جديدًا بإعطائه اسمًا.\n3. افتح الرف من القائمة لترى محتواه.\n\nيمكن أن يكون الكتاب الواحد في عدة رفوف."
+      }
+    },
+    {
+      "id": "sinkronisasi",
+      "kategori": "data",
+      "urutan": 1,
+      "judul": {
+        "id": "Sinkronisasi dengan Google Drive",
+        "en": "Syncing with Google Drive",
+        "ar": "المزامنة مع Google Drive"
+      },
+      "ringkas": {
+        "id": "Cadangkan sorotan, catatan, rak, dan riwayat; pakai di beberapa perangkat.",
+        "en": "Back up highlights, notes, shelves and history; use on several devices.",
+        "ar": "انسخ احتياطيًا التظليلات والملاحظات والرفوف والسجل، واستخدمها على عدة أجهزة."
+      },
+      "isi": {
+        "id": "Sinkronisasi menyimpan data pribadi Anda ke **Google Drive Anda sendiri**, di folder khusus aplikasi yang tidak terlihat oleh aplikasi lain.\n\n## Cara memakai\n\n1. Buka menu **Sinkronisasi**.\n2. Ketuk masuk dan pilih akun Google Anda.\n3. Izinkan akses yang diminta.\n4. Ketuk **Sinkronkan sekarang**.\n\nDi perangkat lain, masuk dengan akun yang sama lalu sinkronkan. Sorotan, catatan, rak, dan riwayat akan digabungkan.\n\n> Yang disinkronkan adalah data buatan Anda, bukan isi kitab. Kitab diunduh ulang dari katalog bila diperlukan.\n\nSinkronisasi adalah fitur **Premium**.",
+        "en": "Sync stores your personal data in **your own Google Drive**, in an app-specific folder that other apps cannot see.\n\n## How to use it\n\n1. Open the **Sync** menu.\n2. Tap sign in and choose your Google account.\n3. Allow the requested access.\n4. Tap **Sync now**.\n\nOn another device, sign in with the same account and sync. Highlights, notes, shelves and history are merged.\n\n> What is synced is the data you created, not the book contents. Books are re-downloaded from the catalog when needed.\n\nSync is a **Premium** feature.",
+        "ar": "تحفظ المزامنة بياناتك الشخصية في **Google Drive الخاص بك**، داخل مجلد مخصص للتطبيق لا تراه التطبيقات الأخرى.\n\n## طريقة الاستخدام\n\n1. افتح قائمة **المزامنة**.\n2. اضغط تسجيل الدخول واختر حساب Google.\n3. اسمح بالصلاحيات المطلوبة.\n4. اضغط **زامن الآن**.\n\nعلى جهاز آخر سجّل الدخول بالحساب نفسه ثم زامن. تُدمج التظليلات والملاحظات والرفوف والسجل.\n\n> ما يُزامَن هو البيانات التي أنشأتها لا محتوى الكتب. تُعاد تنزيل الكتب من الفهرس عند الحاجة.\n\nالمزامنة ميزة **Premium**."
+      }
+    },
+    {
+      "id": "masalah",
+      "kategori": "data",
+      "urutan": 2,
+      "judul": {
+        "id": "Kitab tidak muncul atau unduhan gagal",
+        "en": "Book missing or download failed",
+        "ar": "الكتاب لا يظهر أو فشل التنزيل"
+      },
+      "ringkas": {
+        "id": "Langkah pemeriksaan cepat.",
+        "en": "Quick checks.",
+        "ar": "خطوات فحص سريعة."
+      },
+      "isi": {
+        "id": "Coba berurutan:\n\n1. Pastikan internet aktif, lalu ketuk **Coba lagi**.\n2. Pastikan ruang penyimpanan perangkat masih cukup.\n3. Tutup aplikasi sepenuhnya lalu buka lagi.\n4. Jika pencarian tidak menemukan teks kitab baru, buka **Pengaturan** dan pilih **Indeks ulang semua kitab**.\n5. Jika masih bermasalah, catat judul kitab dan pesan galatnya, lalu hubungi pengembang.",
+        "en": "Try in order:\n\n1. Make sure internet is on, then tap **Try again**.\n2. Make sure the device has enough storage.\n3. Fully close the app and open it again.\n4. If search does not find text from a new book, open **Settings** and choose **Re-index all books**.\n5. If it still fails, note the book title and the error message, and contact the developer.",
+        "ar": "جرّب بالترتيب:\n\n1. تأكد من تشغيل الإنترنت ثم اضغط **حاول مجددًا**.\n2. تأكد من وجود مساحة كافية على الجهاز.\n3. أغلق التطبيق تمامًا ثم افتحه من جديد.\n4. إذا لم يجد البحث نص كتاب جديد، افتح **الإعدادات** واختر **إعادة فهرسة كل الكتب**.\n5. إذا استمرت المشكلة فسجّل عنوان الكتاب ورسالة الخطأ وتواصل مع المطوّر."
+      }
+    },
+    {
+      "id": "perpustakaan-sendiri",
+      "kategori": "mulai",
+      "urutan": 3,
+      "judul": {
+        "id": "Membuat perpustakaan sendiri (katalog JSON)",
+        "en": "Building your own library (JSON catalog)",
+        "ar": "إنشاء مكتبتك الخاصة (فهرس JSON)"
+      },
+      "ringkas": {
+        "id": "Pengganti atau pelengkap Turath.io.",
+        "en": "An alternative or addition to Turath.io.",
+        "ar": "بديل عن Turath.io أو إضافة إليه."
+      },
+      "isi": {
+        "id": "Sumber kitab bawaan aplikasi adalah **Turath.io**. Jika Anda tidak berkenan memakai sumber itu, buat perpustakaan sendiri dengan satu file **katalog.json**.\n\n## Yang perlu disiapkan\n\n- File kitab format **.sqlite** (Maktabah). Boleh dikompres jadi **.sqlite.gz**. File .bok, .db, atau .epub ubah dulu lewat **Impor kitab**.\n- File **katalog.json** berisi daftar kitab.\n- Hosting **HTTPS**: GitHub Pages (gratis), Cloudflare R2, atau server sendiri.\n\n## Isi katalog.json\n\n```\n{\"name\": \"Perpustakaan Kami\", \"books\": [\n  {\"id\": \"safinah\", \"title\": \"سفينة النجا\", \"author\": \"...\",\n   \"category\": \"الفقه\", \"url\": \"kitab/safinah.sqlite.gz\", \"version\": \"1\"}\n]}\n```\n\n- `title` dan `url` wajib. `url` boleh relatif terhadap katalog.json.\n- `id` sebaiknya tetap dan unik. Ganti `version` bila file kitab diperbarui.\n\n## Memasang di aplikasi\n\n1. Buka **Unduh kitab**, ketuk ikon pengaturan, lalu **Sumber katalog**.\n2. Tempel alamat katalog.json di kolom **Katalog JSON sendiri**.\n3. Jika tidak ingin Turath.io, matikan sakelarnya.\n4. Tekan **Simpan**. Kitab Anda muncul di layar Unduh.\n\n> Di hosting publik, taruh hanya kitab yang boleh Anda sebarkan.\n\nKatalog JSON sendiri adalah fitur **Premium**.",
+        "en": "The app's default book source is **Turath.io**. If you prefer not to use it, build your own library with a single **katalog.json** file.\n\n## What you need\n\n- Book files in **.sqlite** (Maktabah) format, optionally gzipped as **.sqlite.gz**. Convert .bok, .db or .epub files first with **Import book**.\n- A **katalog.json** file listing the books.\n- **HTTPS** hosting: GitHub Pages (free), Cloudflare R2 or your own server.\n\n## katalog.json contents\n\n```\n{\"name\": \"Our Library\", \"books\": [\n  {\"id\": \"safinah\", \"title\": \"سفينة النجا\", \"author\": \"...\",\n   \"category\": \"الفقه\", \"url\": \"kitab/safinah.sqlite.gz\", \"version\": \"1\"}\n]}\n```\n\n- `title` and `url` are required. `url` may be relative to katalog.json.\n- Keep `id` stable and unique. Change `version` when a book file is updated.\n\n## Setting it up in the app\n\n1. Open **Download books**, tap the settings icon, then **Catalog sources**.\n2. Paste the katalog.json link into **Custom JSON Catalog**.\n3. If you do not want Turath.io, switch it off.\n4. Tap **Save**. Your books appear on the Download screen.\n\n> On public hosting, only put books you are allowed to share.\n\nA custom JSON catalog is a **Premium** feature.",
+        "ar": "المصدر الافتراضي للكتب في التطبيق هو **Turath.io**. إن لم ترغب فيه فأنشئ مكتبتك الخاصة بملف واحد هو **katalog.json**.\n\n## ما تحتاج إليه\n\n- ملفات الكتب بصيغة **sqlite** (المكتبة)، ويمكن ضغطها إلى **sqlite.gz**. حوّل ملفات bok و db و epub أولًا عبر **استيراد كتاب**.\n- ملف **katalog.json** يسرد الكتب.\n- استضافة **HTTPS**: GitHub Pages (مجانًا) أو Cloudflare R2 أو خادمك.\n\n## محتوى katalog.json\n\n```\n{\"name\": \"مكتبتنا\", \"books\": [\n  {\"id\": \"safinah\", \"title\": \"سفينة النجا\", \"author\": \"...\",\n   \"category\": \"الفقه\", \"url\": \"kitab/safinah.sqlite.gz\", \"version\": \"1\"}\n]}\n```\n\n- الحقلان `title` و `url` إلزاميان، ويمكن أن يكون `url` نسبيًا إلى katalog.json.\n- اجعل `id` ثابتًا وفريدًا، وغيّر `version` عند تحديث ملف الكتاب.\n\n## الإعداد في التطبيق\n\n1. افتح **تنزيل الكتب** واضغط أيقونة الإعدادات ثم **مصادر الفهرس**.\n2. الصق رابط katalog.json في خانة **فهرس JSON خاص**.\n3. إن لم ترغب في Turath.io فأوقف مفتاحه.\n4. اضغط **حفظ**، فتظهر كتبك في شاشة التنزيل.\n\n> لا تضع في الاستضافة العامة إلا الكتب التي يحق لك نشرها.\n\nالفهرس الخاص ميزة **Premium**."
+      }
+    }
+  ]
+}
